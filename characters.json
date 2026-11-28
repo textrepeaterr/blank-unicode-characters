@@ -1,0 +1,309 @@
+{
+  "unicodeVersionChecked": "15.1.0",
+  "characters": [
+    {
+      "codePoint": "U+0020",
+      "name": "SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+00A0",
+      "name": "NO-BREAK SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+1680",
+      "name": "OGHAM SPACE MARK",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+2000",
+      "name": "EN QUAD",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+2001",
+      "name": "EM QUAD",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+2002",
+      "name": "EN SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+2003",
+      "name": "EM SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+2004",
+      "name": "THREE-PER-EM SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+2005",
+      "name": "FOUR-PER-EM SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+2006",
+      "name": "SIX-PER-EM SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+2007",
+      "name": "FIGURE SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+2008",
+      "name": "PUNCTUATION SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+2009",
+      "name": "THIN SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+200A",
+      "name": "HAIR SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+202F",
+      "name": "NARROW NO-BREAK SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+205F",
+      "name": "MEDIUM MATHEMATICAL SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+3000",
+      "name": "IDEOGRAPHIC SPACE",
+      "category": "Zs",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": true
+    },
+    {
+      "codePoint": "U+200B",
+      "name": "ZERO WIDTH SPACE",
+      "category": "Cf",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+200C",
+      "name": "ZERO WIDTH NON-JOINER",
+      "category": "Cf",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+200D",
+      "name": "ZERO WIDTH JOINER",
+      "category": "Cf",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+2060",
+      "name": "WORD JOINER",
+      "category": "Cf",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+FEFF",
+      "name": "ZERO WIDTH NO-BREAK SPACE",
+      "category": "Cf",
+      "jsWhitespace": true,
+      "removedByJsTrim": true,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+180E",
+      "name": "MONGOLIAN VOWEL SEPARATOR",
+      "category": "Cf",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+115F",
+      "name": "HANGUL CHOSEONG FILLER",
+      "category": "Lo",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+1160",
+      "name": "HANGUL JUNGSEONG FILLER",
+      "category": "Lo",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+3164",
+      "name": "HANGUL FILLER",
+      "category": "Lo",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+FFA0",
+      "name": "HALFWIDTH HANGUL FILLER",
+      "category": "Lo",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+2800",
+      "name": "BRAILLE PATTERN BLANK",
+      "category": "So",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+034F",
+      "name": "COMBINING GRAPHEME JOINER",
+      "category": "Mn",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+00AD",
+      "name": "SOFT HYPHEN",
+      "category": "Cf",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+2061",
+      "name": "FUNCTION APPLICATION",
+      "category": "Cf",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+2062",
+      "name": "INVISIBLE TIMES",
+      "category": "Cf",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+2063",
+      "name": "INVISIBLE SEPARATOR",
+      "category": "Cf",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+2064",
+      "name": "INVISIBLE PLUS",
+      "category": "Cf",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+17B4",
+      "name": "KHMER VOWEL INHERENT AQ",
+      "category": "Mn",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+17B5",
+      "name": "KHMER VOWEL INHERENT AA",
+      "category": "Mn",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+1D159",
+      "name": "MUSICAL SYMBOL NULL NOTEHEAD",
+      "category": "So",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    },
+    {
+      "codePoint": "U+1D173",
+      "name": "MUSICAL SYMBOL BEGIN BEAM",
+      "category": "Cf",
+      "jsWhitespace": false,
+      "removedByJsTrim": false,
+      "removedByPythonStrip": false
+    }
+  ]
+}

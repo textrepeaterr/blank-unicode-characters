@@ -1,0 +1,17 @@
+const assert = require('assert');
+const { findInvisible, clean, looksBlank } = require('./invisible');
+assert.deepStrictEqual(findInvisible('pass​word').map(x => x.codePoint), ['U+200B']);
+assert.strictEqual(findInvisible('pass​word')[0].index, 4);
+assert.strictEqual(clean('pass​word'), 'password');
+assert.strictEqual(clean('10 000'), '10 000');
+assert.strictEqual(clean('﻿hello'), 'hello');
+const family = '\u{1F468}‍\u{1F469}‍\u{1F467}';
+assert.strictEqual(clean(family), family);
+assert.strictEqual(clean(family, { keepEmojiJoiners: false }), '\u{1F468}\u{1F469}\u{1F467}');
+assert.strictEqual(clean('❤️'), '❤️');
+assert.strictEqual(looksBlank('ㅤ'), true);
+assert.strictEqual(looksBlank('⠀\n⠀'), true);
+assert.strictEqual(looksBlank(' ​ '), true);
+assert.strictEqual(looksBlank('hiㅤ'), false);
+assert.strictEqual(looksBlank(''), true);
+console.log('JS tests passed');
